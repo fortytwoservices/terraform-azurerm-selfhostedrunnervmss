@@ -4,7 +4,7 @@
 
 | :exclamation: NB!                                                                                   |
 | --------------------------------------------------------------------------------------------------- |
-| The `windows-2025-vs2026` label will be deprecated from 04.01.2027. No new versions will be added. |
+| The `windows-2025-vs2026` label will be deprecated from 04.01.2027. No new versions will be added.  |
 | Use `windows-latest` or `windows-2025` instead.                                                     |
 
 | :exclamation: NB!                                                              |
