@@ -1,5 +1,12 @@
 # Changelog
 
+## [2.2.0](https://github.com/fortytwoservices/terraform-azurerm-selfhostedrunnervmss/compare/v2.1.0...v2.2.0) (2027-01-01)
+
+
+### Features
+
+* add new warning about deprecation of a sku plan ([#396](https://github.com/fortytwoservices/terraform-azurerm-selfhostedrunnervmss/issues/396)) ([29decb4](https://github.com/fortytwoservices/terraform-azurerm-selfhostedrunnervmss/commit/29decb4baab75430557b44be4d3170475328163e))
+
 ## [2.1.0](https://github.com/fortytwoservices/terraform-azurerm-selfhostedrunnervmss/compare/v2.0.0...v2.1.0) (2026-10-22)
 
 
