@@ -45,10 +45,15 @@ jobs:
     needs: terraform
     permissions:
       contents: write
+      id-token: write
       pull-requests: write
     steps:
+      - uses: actions/create-github-app-token@acaece7d8da19e4b5d04e168913c70a76932682e # v3.5.0
+        id: app-token
+        with:
+          client-id: ${{ vars.APP_CLIENT_ID }}
       - uses: googleapis/release-please-action@668c1de704f17c706ec89857d41bc761a4835d9a # v5.0.2
         with:
-          token: ${{ secrets.MARVIN_PAT }}
+          token: ${{ steps.app-token.outputs.token }}
           config-file: .github/release-please-config.json
           manifest-file: .github/.release-please-manifest.json

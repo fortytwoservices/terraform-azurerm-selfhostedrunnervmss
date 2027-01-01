@@ -1,5 +1,10 @@
 # Self Hosted Runners Virtual Machine Scale Set
 
+| :exclamation: NB!                                                                                   |
+| --------------------------------------------------------------------------------------------------- |
+| The `windows-2025-vs2026` label will be deprecated from 04.01.2027. No new versions will be added.  |
+| Use `windows-latest` or `windows-2025` instead.                                                     |
+
 | :exclamation: NB!                                                              |
 | ------------------------------------------------------------------------------ |
 | The SKU windows2019-latest is deprecated and no new versions will be released. |
